@@ -1,0 +1,7 @@
+package com.cinemaverse.service;
+
+public class InvalidRequestException extends RuntimeException {
+    public InvalidRequestException(String message) {
+        super(message);
+    }
+}
