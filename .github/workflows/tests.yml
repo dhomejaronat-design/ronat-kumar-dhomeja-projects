@@ -72,6 +72,23 @@ jobs:
           cmake --build tsan --parallel
           ./tsan/impulse_tests --gtest_filter='JobSystem.*:Broadphase.*:World.Determ*'
 
+  llm-inference-bench:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: llm-inference-bench
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install (CPU only, no GPU or vLLM needed for the tests)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install triton httpx fastapi uvicorn pytest
+      - name: Tests (Triton kernel runs in the Triton interpreter)
+        run: python -m pytest -q
+
   payment-ledger:
     runs-on: ubuntu-latest
     defaults:

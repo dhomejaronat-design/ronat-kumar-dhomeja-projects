@@ -1,0 +1,7 @@
+# vllm brings torch, triton and transformers with it
+vllm
+httpx
+matplotlib
+pytest
+fastapi
+uvicorn
