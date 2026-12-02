@@ -85,7 +85,7 @@ jobs:
       - name: Install (CPU only, no GPU or vLLM needed for the tests)
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install triton httpx fastapi uvicorn pytest
+          pip install triton numpy httpx fastapi uvicorn pytest
       - name: Tests (Triton kernel runs in the Triton interpreter)
         run: python -m pytest -q
 
