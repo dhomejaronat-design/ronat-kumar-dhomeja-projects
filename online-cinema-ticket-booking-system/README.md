@@ -5,7 +5,7 @@ A full stack web app for booking cinema tickets. Customers browse films, watch t
 
 **Stack:** Angular and TypeScript (frontend), Node.js and Express (REST API), MySQL, JWT auth, bcrypt, Multer uploads, Nodemailer
 
-**Java back end:** a second back end in Java with Spring Boot, Spring Data JPA and JUnit 5 lives in [`backend-java/`](backend-java). It focuses on safe seat booking: seat holds that expire, a database constraint that makes double booking impossible, and 28 tests including a 20-thread race for one seat.
+**Java back end:** a second back end in Java with Spring Boot, Spring Data JPA and JUnit 5 lives in [`backend-java/`](backend-java). It focuses on safe seat booking: seat holds that expire, a database constraint that makes double booking impossible, and 27 tests including a 20-thread race for one seat.
 
 ## Features
 
