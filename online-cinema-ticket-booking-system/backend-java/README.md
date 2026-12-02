@@ -40,7 +40,7 @@ Errors come back as standard problem details (RFC 7807) with `400`, `404`, `409`
 
 ## Tests
 
-28 JUnit 5 tests run against an in-memory H2 database:
+27 JUnit 5 tests run against an in-memory H2 database:
 
 - **Booking rules:** holds, confirms, expiry, cancelling, seat map, prices in cents
 - **Concurrency:** 20 threads race for the same seat and exactly one wins; 5 threads booking different seats all succeed
